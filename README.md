@@ -7,7 +7,7 @@ I turn complex app workflows and team processes into clear, step-by-step User Gu
 ## Portfolio Samples
 
 1. **User Guide:** [How to Trim a Video Clip on CapCut](./CapCut-user-guide.md.md)
-2. **Standard Operating Procedure (SOP):** [Creating and Scheduling a Brand Graphic in Canva](./canva-brand-graphic-sop.md)
+2. **Standard Operating Procedure (SOP):** [Creating and Scheduling a Brand Graphic in Canva](./canva-brand-graphic-sop.md.md)
 3. **Troubleshooting Guide:** [Fixing Instagram Story Audio Upload Issues](./instagram-audio-troubleshooting.md)
 
 ## Contact Me
